@@ -4,7 +4,7 @@ int main()
 
  printf("hi");
  printf("\n priya chowdhury");
- printf("hello world");
+ printf("hello priya");
  
     return 0;
 }
